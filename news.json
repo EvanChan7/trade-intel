@@ -1,14 +1,118 @@
 {
-  "updated_at": "2026-12-10T15:08:25.127317+00:00",
-  "count": 58,
+  "updated_at": "2026-12-11T16:09:30.579204+00:00",
+  "count": 60,
   "events": [
     {
-      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNC1pUWJWMEZFWjYwcDd4cVd6Z1pIanRtVkhDampnVVY5VUFuWlBrX2dQcTYzRFdGdjZkSUQweVVONXllSWRVNHFzV0NmbXFqOEJVRjlmSVJZNnFRQS1qem93TXZiaGlTclBzVnc3b01fMEtGY3ZGUURnR2E1RTV1ZE1qYXJ2bl9RMG9tZmg0d0ZNTWM5TnhRZ0M3MGdGaWdmY2ZZSjZKRkdCclQ2SEpzc3lzUzVveVkzVGJ0dkZJMnBmZ0wy?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tRHlzcy02OUFlcXh1R1VNWVYwQUNYYmU1U095TXlLVGNrcWdlVmw3ZDN1aktseG9QQkpwWlFsczdUTFhZVUlGczNMbmlka0ZmblN5VGJRU2xCdHZyRS1LZnV0Z0daT2wzQ21BNUJIUGJFN19uaXE4?oc=5",
+      "source": "Google News-中国商务部",
+      "title": "英国贸易救济局拟对自中国进口的臂式升降平台采取新的反倾销措施 - WTO/FTA咨询网",
+      "summary": "英国贸易救济局拟对自中国进口的臂式升降平台采取新的反倾销措施&nbsp;&nbsp;WTO/FTA咨询网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tRHlzcy02OUFlcXh1R1VNWVYwQUNYYmU1U095TXlLVGNrcWdlVmw3ZDN1aktseG9QQkpwWlFsczdUTFhZVUlGczNMbmlka0ZmblN5VGJRU2xCdHZyRS1LZnV0Z0daT2wzQ21BNUJIUGJFN19uaXE4?oc=5",
+      "date": "2026-12-11T01:21:21+00:00"
+    },
+    {
+      "id": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "更严格的欧盟空气质量规则生效以减少有害污染",
+      "summary": "修订后的《环境空气质量指令》已开始实施，设定了更严格的污染物限值，并扩大了公民获得清洁空气的权利。",
+      "url": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-member-states-agreement-protect-public-health-modernised-tobacco-taxation-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "委员会欢迎成员国同意通过现代化烟草税收框架保护公众健康",
+      "summary": "欧盟委员会欢迎欧盟部长今天在经济和金融事务理事会上就修订欧盟烟草税收指令达成的总体方案。",
+      "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-member-states-agreement-protect-public-health-modernised-tobacco-taxation-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://oceans-and-fisheries.ec.europa.eu/news/commission-approves-changes-and-eur29-million-increase-french-state-aid-scheme-fishing-companies-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "委员会批准对法国国家援助计划进行修改并增加 2900 万欧元，以应对燃油价格上涨的渔业公司",
+      "summary": "欧盟委员会已批准对法国国家援助计划进行修改，包括增加 2900 万欧元的预算，以帮助因中东危机而面临燃料价格上涨的渔业公司。",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/news/commission-approves-changes-and-eur29-million-increase-french-state-aid-scheme-fishing-companies-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://energy.ec.europa.eu/news/renewfm-8-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "RENEWFM：在芬兰和保加利亚选定 8 个太阳能项目，耗资 3820 万欧元",
+      "summary": "欧盟委员会在欧盟可再生能源融资机制（RENEWFM）2026年号召下选择了8个太阳能光伏（PV）项目。",
+      "url": "https://energy.ec.europa.eu/news/renewfm-8-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur5-million-humanitarian-aid-address-malnutrition-afghanistan-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "欧盟发放500万欧元人道主义援助解决阿富汗营养不良问题",
+      "summary": "这笔资金将有助于确保足够的即用型治疗食品供应，这是一种用于治疗营养不良的基本医疗商品。人道主义合作伙伴可以采购超过 77,000 箱这种治疗食品，每月使多达 110,000 名需要治疗的儿童受益。",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur5-million-humanitarian-aid-address-malnutrition-afghanistan-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://environment.ec.europa.eu/news/2030-environmental-goals-remain-work-progress-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "2030 年环境目标仍在进行中",
+      "summary": "欧洲环境署发布了对第八个环境行动计划目标进展的年度评估。",
+      "url": "https://environment.ec.europa.eu/news/2030-environmental-goals-remain-work-progress-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "欧洲人现在受到更好的空气质量标准的保护",
+      "summary": "欧盟国家必须在 2026 年 12 月 11 日之前将欧盟环境空气质量指令转化为国家法律",
+      "url": "https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://oceans-and-fisheries.ec.europa.eu/news/eu-reaches-agreement-norway-fishing-opportunities-2027-2026-12-11_en",
+      "source": "欧盟委员会",
+      "title": "欧盟与挪威就2027年捕鱼机会达成协议",
+      "summary": "12月10日晚，欧盟和挪威就2027年捕鱼机会达成了协议。协议内容包括鱼类配额交换、渔民互惠水域准入以及斯卡格拉克河和卡特加特海峡的配额设定。",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/news/eu-reaches-agreement-norway-fishing-opportunities-2027-2026-12-11_en",
+      "date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
       "source": "Reuters-全球贸易",
-      "title": "洞察：随着贸易休战最后期限临近，中美领导人将举行会面 - ICIS",
-      "summary": "洞察：随着贸易休战最后期限临近，美国和中国领导人将举行会面 ICIS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNC1pUWJWMEZFWjYwcDd4cVd6Z1pIanRtVkhDampnVVY5VUFuWlBrX2dQcTYzRFdGdjZkSUQweVVONXllSWRVNHFzV0NmbXFqOEJVRjlmSVJZNnFRQS1qem93TXZiaGlTclBzVnc3b01fMEtGY3ZGUURnR2E1RTV1ZE1qYXJ2bl9RMG9tZmg0d0ZNTWM5TnhRZ0M3MGdGaWdmY2ZZSjZKRkdCclQ2SEpzc3lzUzVveVkzVGJ0dkZJMnBmZ0wy?oc=5",
-      "date": "2026-12-10T15:04:22+00:00"
+      "title": "特朗普称美国将延长与中国的贸易休战 - Bloomberg.com",
+      "summary": "特朗普称美国将延长与中国的贸易休战 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+      "date": "2026-12-10T22:44:15+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
+      "source": "Reuters-全球贸易",
+      "title": "特朗普表示美国将延长与中国的贸易休战 - Farm Progress",
+      "summary": "特朗普表示美国将延长与中国的贸易休战协议 Farm Progress",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
+      "date": "2026-12-10T19:36:37+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1elhhTXB3TFpwTC1iemFUYnB0QkNuZ1dQUHZMTXFTUzZqdTZSa3ZqZktnZUdIWVNSYk5SX0pmMkZUWTJlZzRldTNzX1ZMRTFVNDlWZkhheDB5NVc1dEpfWjhKaXpsMlVULXJLZk9tTldsN0pMTFo5YUZQMA?oc=5",
+      "source": "Reuters-全球贸易",
+      "title": "众议院小组审查中国机器人领先地位和美国出口管制 - Legis1",
+      "summary": "众议院小组审查中国机器人领先地位和美国出口管制立法1",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1elhhTXB3TFpwTC1iemFUYnB0QkNuZ1dQUHZMTXFTUzZqdTZSa3ZqZktnZUdIWVNSYk5SX0pmMkZUWTJlZzRldTNzX1ZMRTFVNDlWZkhheDB5NVc1dEpfWjhKaXpsMlVULXJLZk9tTldsN0pMTFo5YUZQMA?oc=5",
+      "date": "2026-12-10T17:41:50+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5",
+      "source": "Reuters-全球贸易",
+      "title": "特朗普表示美国将延长与中国的贸易休战 - Politico",
+      "summary": "特朗普表示美国将延长与中国的贸易休战",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5",
+      "date": "2026-12-10T16:08:00+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
+      "source": "Reuters-全球贸易",
+      "title": "特朗普称美国将在 G20 峰会前延长对华贸易休战 - 南华早报",
+      "summary": "特朗普表示美国将在 G20 与习近平会面之前延长对华贸易休战",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
+      "date": "2026-12-10T15:44:45+00:00"
     },
     {
       "id": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
@@ -19,20 +123,100 @@
       "date": "2026-12-10T05:00:00+00:00"
     },
     {
+      "id": "https://employment-social-affairs.ec.europa.eu/news/validation-and-recognition-trainings-spotlight-lifelong-learning-week-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "终身学习周聚焦培训的验证和认可",
+      "summary": "2026 年 11 月 30 日至 12 月 4 日，终身学习周 (LLLWeek) 探讨了欧洲如何更好地认识一生中获得的技能和知识，无论是通过正规教育、工作、志愿服务还是其他非正规和非正式的学习经历。",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/validation-and-recognition-trainings-spotlight-lifelong-learning-week-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "挪威和冰岛签署协议加入CBAM共同中央平台采购安排",
+      "summary": "2026 年 12 月 7 日星期一，签字仪式标志着碳边界调整机制 (CBAM) 向欧洲经济区 (EEA) 延伸的重要一步。",
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://energy-efficient-products.ec.europa.eu/news/commission-proposes-new-european-product-act-strengthen-product-safety-simplify-rules-and-support-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "委员会提出新的《欧洲产品法》，以加强产品安全、简化规则并支持翻新",
+      "summary": "今天，欧盟委员会通过了欧洲产品法提案。该法案将加强执法，以防止......",
+      "url": "https://energy-efficient-products.ec.europa.eu/news/commission-proposes-new-european-product-act-strengthen-product-safety-simplify-rules-and-support-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "北海能源合作推进区域海上风电部署",
+      "summary": "欧盟委员会和丹麦、德国、荷兰、比利时、法国、卢森堡、爱尔兰和挪威的能源部长今天在德国和欧洲委员会 2026 NSEC 共同主席国的主持下，以北海能源合作形式 (NSEC) 举行会议。",
+      "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://transport.ec.europa.eu/news-events/news/new-study-proposing-ways-address-air-traffic-controller-shortage-eu-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "新研究提出解决欧盟空中交通管制员短缺问题的方法",
+      "summary": "欧盟委员会发布了一项研究，评估了欧盟空中交通管制员 (ATCO) 劳动力面临的挑战、其根本原因以及解决方案。",
+      "url": "https://transport.ec.europa.eu/news-events/news/new-study-proposing-ways-address-air-traffic-controller-shortage-eu-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://oceans-and-fisheries.ec.europa.eu/news/eu-and-mauritius-renew-their-sustainable-fisheries-partnership-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "欧盟与毛里求斯续签可持续渔业伙伴关系",
+      "summary": "欧盟和毛里求斯签署了新的可持续渔业伙伴关系协议及其实施议定书，重申了双方在渔业领域长达 37 年的伙伴关系。",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/news/eu-and-mauritius-renew-their-sustainable-fisheries-partnership-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://defence-industry-space.ec.europa.eu/agreement-military-mobility-boosts-eu-defence-readiness-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "军事机动性协议增强欧盟防务准备",
+      "summary": "委员会欢迎欧洲议会和理事会就《军事机动条例》达成政治协议。这项具有里程碑意义的协议将使欧盟更接近“军事申根”，并增强其在当前安全环境中采取行动的能力。",
+      "url": "https://defence-industry-space.ec.europa.eu/agreement-military-mobility-boosts-eu-defence-readiness-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://oceans-and-fisheries.ec.europa.eu/news/eu-uk-and-norway-agree-fishing-opportunities-north-sea-2027-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "欧盟、英国和挪威就 2027 年北海捕鱼机会达成一致",
+      "summary": "12月10日，欧盟与英国和挪威就2027年共同管理北海鱼类种群达成协议。该协议确保了宝贵的捕捞机会，并为三方的船队和运营商提供了可预测性。",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/news/eu-uk-and-norway-agree-fishing-opportunities-north-sea-2027-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://international-partnerships.ec.europa.eu/news-and-events/news/french-guiana-gets-its-first-direct-submarine-cable-connection-continental-europe-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "法属圭亚那开通第一条直接连接欧洲大陆的海底电缆",
+      "summary": "今天，欧盟支持的 Lum@link 海底电缆的开通标志着法属圭亚那和欧洲大陆之间的首次直接数字连接。",
+      "url": "https://international-partnerships.ec.europa.eu/news-and-events/news/french-guiana-gets-its-first-direct-submarine-cable-connection-continental-europe-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/european-innovation-council-seeks-next-board-president-2026-12-10_en",
+      "source": "欧盟委员会",
+      "title": "欧洲创新理事会寻找下一任董事会主席",
+      "summary": "欧盟委员会已开始征集欧洲创新理事会 (EIC) 下一任主席的意向书。",
+      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/european-innovation-council-seeks-next-board-president-2026-12-10_en",
+      "date": "2026-12-09T23:00:00+00:00"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
       "source": "Reuters-全球贸易",
-      "title": "美国对 Nvidia 芯片和 ASML 工具的出口限制将通过国会 - Bloomberg.com",
-      "summary": "美国对 Nvidia 芯片和 ASML 工具的出口限制将通过国会 - Bloomberg.com",
+      "title": "美国对 Nvidia 芯片和 ASML 工具的出口限制将通过国会 - 彭博社",
+      "summary": "美国对 Nvidia 芯片和 ASML 工具的出口限制将通过国会 - 彭博社",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
       "date": "2026-12-09T18:47:33+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
       "source": "Reuters-全球贸易",
-      "title": "ASML警告美国法案可能限制其在华销售 - 路透中文网",
-      "summary": "ASML 对可能限制其在华销售的美国法案发出警告 - 路透中文网",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5",
-      "date": "2026-12-09T18:02:35+00:00"
+      "title": "国防法案中增加了人工智能芯片出口管制，距离可能关闭还有几天；国会议员严厉打击特朗普股权交易 - CNBC",
+      "summary": "国防法案中增加了人工智能芯片出口管制，距离可能关闭还有几天；立法者严厉打击特朗普股权交易 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
+      "date": "2026-12-09T18:34:23+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xYi1ST2I2elVkeU15WFlpZ04wa0NRSk5VOVlOLTh2eW4zRFlnS3IwVEdUNnlHVVBxN0VTNWJrQmRSRVI5a05XY3NBdWRSbDJQN2poSm1nNGxTVUJrc3k2NklyM2M5NUFqRV9CSmJJZ2RYZTZK?oc=5",
@@ -51,28 +235,12 @@
       "date": "2026-12-09T12:51:40+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUUzTmpBa2ZfdmVJamFpQ19IM3hpaENqZXgwdkxfTTlObkhGY0lvbFpNaHhTUmlocnowdjF1Y2FCWEQzeWVPWUdfemdSSkpLNEFOODFvQzZlU0t2MWNHeFVoXzdydkV4cWxrd3RDS3ZNUEoxQW12NmtaLWpkUVFwakJzUkowTl9JZkZnUWctenVKS0Vm?oc=5",
-      "source": "Reuters-全球贸易",
-      "title": "美国国会希望加强对先进芯片的出口管制 - Bloomberg.com",
-      "summary": "美国国会希望加强对先进芯片的出口管制 - 彭博社",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUUzTmpBa2ZfdmVJamFpQ19IM3hpaENqZXgwdkxfTTlObkhGY0lvbFpNaHhTUmlocnowdjF1Y2FCWEQzeWVPWUdfemdSSkpLNEFOODFvQzZlU0t2MWNHeFVoXzdydkV4cWxrd3RDS3ZNUEoxQW12NmtaLWpkUVFwakJzUkowTl9JZkZnUWctenVKS0Vm?oc=5",
-      "date": "2026-12-09T12:00:02+00:00"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWtOa0g1V18xNDZtS1p2VFlLVmprTG15WjNzSm1scm01T0tpU25XM2I0QlIwXzFlUWFMLXNWQUY1bHU5NGVvTHRQTkhYU0N3SmV2Ti0xNXNtUmlIUFJwNUtLQkkxX2pCVGVhTGtqaUNweXBVUlJhOGljdndWNkczX3RTYVBILWV6Z09ucGJFSQ?oc=5",
       "source": "Google News-中国商务部",
       "title": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知 - 商务部",
       "summary": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知&nbsp;&nbsp;商务部",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWtOa0g1V18xNDZtS1p2VFlLVmprTG15WjNzSm1scm01T0tpU25XM2I0QlIwXzFlUWFMLXNWQUY1bHU5NGVvTHRQTkhYU0N3SmV2Ti0xNXNtUmlIUFJwNUtLQkkxX2pCVGVhTGtqaUNweXBVUlJhOGljdndWNkczX3RTYVBILWV6Z09ucGJFSQ?oc=5",
       "date": "2026-12-09T09:54:00+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHRlZ21hTG5PQ0pxaUNEakN6ODd3bnlWM0dIU2h3TUxqUzV4RkJOQkxOcXZlQWNlMkZwcGltRW9UeUhsNVk1Smo1LUttdS1aXy00aFFjZld2RHdFOHUyVjIyTHBzRkFvOFk2dFo0R1VyWnRaWEtLOGZxcUJRRnB3UExYd0RzblJwQ3FjblMxb0Q?oc=5",
-      "source": "Reuters-全球贸易",
-      "title": "中国出口管制改变晶圆厂支出，值得关注的 3 只美国芯片股 - 雅虎财经",
-      "summary": "随着中国出口管制改变晶圆厂支出，值得关注的 3 只美国芯片股 雅虎财经",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHRlZ21hTG5PQ0pxaUNEakN6ODd3bnlWM0dIU2h3TUxqUzV4RkJOQkxOcXZlQWNlMkZwcGltRW9UeUhsNVk1Smo1LUttdS1aXy00aFFjZld2RHdFOHUyVjIyTHBzRkFvOFk2dFo0R1VyWnRaWEtLOGZxcUJRRnB3UExYd0RzblJwQ3FjblMxb0Q?oc=5",
-      "date": "2026-12-09T09:12:44+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rVUJxTHRlLUxrSWlHNjFycmtiQnJvbEduN0F2NVNxQ3NSTlppZ1dpaTFNNEhUNENzd1cyN3VpTzRYTkJTQnl6WjNuSHUtMGt2YVdOejJPOGxMbmJhclNtVWg2YVQwcVdSMTBvZE9MTmZZZjJxQ1BCbEZ5aTJmQXc?oc=5",
@@ -83,100 +251,12 @@
       "date": "2026-12-09T08:00:44+00:00"
     },
     {
-      "id": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/wire-2026-concludes-limerick-call-bring-innovation-opportunities-every-european-region-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "WIRE 2026 在利默里克闭幕，呼吁为每个欧洲地区带来创新机会",
-      "summary": "200 多名欧洲研发利益相关者齐聚利默里克并在线探讨创新如何增强区域竞争力和复原力。",
-      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/wire-2026-concludes-limerick-call-bring-innovation-opportunities-every-european-region-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://transport.ec.europa.eu/news-events/news/transport-poverty-help-shape-new-transport-poverty-hub-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "交通贫困：帮助塑造新的交通贫困中心",
-      "summary": "欧盟委员会邀请您帮助塑造新的交通贫困中心并增进对整个欧盟多样化交通需求的了解",
-      "url": "https://transport.ec.europa.eu/news-events/news/transport-poverty-help-shape-new-transport-poverty-hub-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "欧盟禁止向非经合组织国家出口电池黑料",
-      "summary": "该措施是在 2025 年 3 月 5 日更新欧盟废物清单后采取的，该清单将黑色物质归类为危险废物。",
-      "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/commission-launches-advanced-therapy-medicinal-products-coalition-make-europe-leader-innovative-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "委员会成立先进治疗药物产品联盟，使欧洲成为创新疗法的领导者",
-      "summary": "研究和创新新闻快讯：该 ATMP 联盟将汇集成员国、地区、行业、生物集群和投资者，以扩大欧洲先进疗法的开发、制造和交付。",
-      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/commission-launches-advanced-therapy-medicinal-products-coalition-make-europe-leader-innovative-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "欧盟委员会发布关于欧盟国家电力风险防范计划的意见",
-      "summary": "欧盟委员会今天发布了对欧盟国家提交的电力部门风险准备计划的意见。",
-      "url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://home-affairs.ec.europa.eu/news/new-european-police-record-index-system-closes-information-gaps-between-police-across-eu-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "新的欧洲警察记录索引系统缩小了欧盟各地警察之间的信息差距",
-      "summary": "12 月 9 日，新的欧洲警察记录索引系统开始运行，允许欧盟各地的执法机构在一次搜查中检查嫌疑人或被定罪者的警察记录。 该系统由欧洲刑警组织运营，将改善欧盟执法的信息共享。",
-      "url": "https://home-affairs.ec.europa.eu/news/new-european-police-record-index-system-closes-information-gaps-between-police-across-eu-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://policy.trade.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "欧盟委员会提出全面的一揽子计划，以使欧盟供应链更具弹性并加强其贸易工具箱",
-      "summary": "今天，欧盟委员会通过了 DiversifyEU 一揽子计划，这是一项通过供应链多元化、减少对战略部门的依赖以及配备必要的应对工具来加强欧盟经济安全的综合方法。",
-      "url": "https://policy.trade.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commissioner-lahbib-visit-latvia-discuss-preparedness-and-equality-priorities-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "拉赫比卜委员将访问拉脱维亚讨论备灾和平等优先事项",
-      "summary": "讨论将集中于加强政府和社会各部门的准备、加强军民合作以及加强国家和欧盟层面的合作。",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commissioner-lahbib-visit-latvia-discuss-preparedness-and-equality-priorities-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "欧盟更高的动物福利标准",
-      "summary": "欧盟委员会提出了提高动物福利标准的措施，禁止家禽笼养和大规模宰杀日龄雏鸡。",
-      "url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://home-affairs.ec.europa.eu/news/anti-trafficking-networks-welcome-renewed-eu-strategy-and-strengthen-cooperation-private-sector-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "反人口贩运网络欢迎新的欧盟战略并加强与私营部门合作打击人口贩运",
-      "summary": "11 月 30 日和 12 月 1 日，欧盟委员会在布鲁塞尔召集了约 150 名与会者，参加欧盟国家反人口贩运协调员和报告员网络以及欧盟打击人口贩运民间社会平台会议。",
-      "url": "https://home-affairs.ec.europa.eu/news/anti-trafficking-networks-welcome-renewed-eu-strategy-and-strengthen-cooperation-private-sector-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://competition-policy.ec.europa.eu/about/news/commission-services-agree-framework-cooperation-mexicos-national-antitrust-commission-2026-12-09_en",
-      "source": "欧盟委员会",
-      "title": "委员会服务部门与墨西哥国家反垄断委员会达成合作框架",
-      "summary": "欧盟委员会各部门，更具体地说是竞争总司，以及墨西哥竞争主管机构国家反垄断委员会 (CNA)，今天就欧盟和墨西哥之间的竞争事务达成了一项新的合作安排。",
-      "url": "https://competition-policy.ec.europa.eu/about/news/commission-services-agree-framework-cooperation-mexicos-national-antitrust-commission-2026-12-09_en",
-      "date": "2026-12-08T23:00:00+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWlDaGlXSUI3cGkwWnJPUTFXUVNVLWhwYVBaNnlFM0JlTkdoT2Q3U1owY0N5dnR3NmNoTXd0RnJiV1BEX3FJbElBQWNGa3BYV3V1THV6bzVJY0g1aEpmWWg2X3NfQ1cxeWxGY0dGZnJzbjdNZXRaaTBCRjhmaUVCOEZHd0NnbFhkQ0pfMUNUY3I2cGkzUUpISmRuZWV4Y1pPbXloaDhjanhxcmMxdXdN0gG0AUFVX3lxTE1ocTBBWGhmR0ZLbnNCWTlLd3dyYTVRN3Q5eTZIVDBfdDdHYmV1Q0pjc20tQ29lTjlZdHdaTnZkN2Znci1lWFM3bzJlaGU3N2RQVDBWOE9yd0xZN0ZKSW5ma3o3V1NwYjVhNmZzZ1lDQ1BxQUF5NDQ0STZYazBVRmR4QllQOTdIYzk3emt0THpPdG5CU0MwdEhzVExCeVU2Y1lPOXI1cjVjQ05WZnd0eWg3UnduOQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
       "source": "Reuters-全球贸易",
-      "title": "美国政府指控高管将英伟达人工智能芯片转移到中国",
-      "summary": "美国政府指控高管将 Nvidia 人工智能芯片转移到中国",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWlDaGlXSUI3cGkwWnJPUTFXUVNVLWhwYVBaNnlFM0JlTkdoT2Q3U1owY0N5dnR3NmNoTXd0RnJiV1BEX3FJbElBQWNGa3BYV3V1THV6bzVJY0g1aEpmWWg2X3NfQ1cxeWxGY0dGZnJzbjdNZXRaaTBCRjhmaUVCOEZHd0NnbFhkQ0pfMUNUY3I2cGkzUUpISmRuZWV4Y1pPbXloaDhjanhxcmMxdXdN0gG0AUFVX3lxTE1ocTBBWGhmR0ZLbnNCWTlLd3dyYTVRN3Q5eTZIVDBfdDdHYmV1Q0pjc20tQ29lTjlZdHdaTnZkN2Znci1lWFM3bzJlaGU3N2RQVDBWOE9yd0xZN0ZKSW5ma3o3V1NwYjVhNmZzZ1lDQ1BxQUF5NDQ0STZYazBVRmR4QllQOTdIYzk3emt0THpPdG5CU0MwdEhzVExCeVU2Y1lPOXI1cjVjQ05WZnd0eWg3UnduOQ?oc=5",
-      "date": "2026-12-08T18:25:17+00:00"
+      "title": "美国机构就国务院近期法令引发的风险向中国企业发出警告 - 全球制裁和出口管制博客",
+      "summary": "美国机构就国务院近期法令引发的风险向中国企业发布全球制裁和出口管制博客",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
+      "date": "2026-12-08T16:02:33+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMalFrWmtwZGdrMC1qbnRpU3ktSl9yN0xzN1h3QnZhOFphUV8xb01DT0NTWDFmZ05QcFlQSFN5WWZVUmp5Skd4TXN4SjhPSU12M2FDbl82NGMyVGpWWXVtbmViMExJTFJHOFZqTW8tYk1CTUtjQWpCRkU3RW9FSFo4djlFWlRDR2JZUnc0WnIwNzBrT1JHdGY5Ry1wcV9MRVU5cmpaWQ?oc=5",
@@ -211,68 +291,12 @@
       "date": "2026-12-08T02:44:00+00:00"
     },
     {
-      "id": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "委员会根据《数字市场法》指定亚马逊和微软的云服务",
-      "summary": "欧盟委员会今天根据《数字市场法案》(DMA) 指定了首批云计算服务看门人：亚马逊 (Amazon Web Services) (AWS) 和微软 (Microsoft Azure)。",
-      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://agriculture.ec.europa.eu/media/news/eu-agricultural-outlook-2026-35-market-prospects-farm-impacts-and-resilience-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "欧盟农业展望 2026-35：市场前景、农场影响和复原力",
-      "summary": "了解 2026-2035 年欧盟农业展望报告的主要发现，包括生产力趋势、负担能力挑战以及欧盟农业向更可持续生产系统的转变。",
-      "url": "https://agriculture.ec.europa.eu/media/news/eu-agricultural-outlook-2026-35-market-prospects-farm-impacts-and-resilience-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-political-agreement-strengthen-control-drug-precursors-eu-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "欧盟委员会欢迎加强欧盟药物前体管制的政治协议",
-      "summary": "委员会欢迎欧洲议会和理事会就修订欧盟有关可用于制造非法药物的化学品的规则达成政治协议，其中包括旨在逃避现有管制的新化学品，即所谓的“设计前体”。",
-      "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-political-agreement-strengthen-control-drug-precursors-eu-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://policy.trade.ec.europa.eu/news/wto-examines-eu-trade-policy-and-practices-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "世贸组织审查欧盟贸易政策和做法",
-      "summary": "Today the EU presented its trade policy and practices at the World Trade Organization (WTO) in Geneva as part of its 16th Trade Policy Review, covering the review period between 2023 and 2026.",
-      "url": "https://policy.trade.ec.europa.eu/news/wto-examines-eu-trade-policy-and-practices-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur37-million-grants-and-humanitarian-aid-protect-ukrainians-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "欧盟额外发放 3700 万欧元赠款和人道主义援助以保护乌克兰人",
-      "summary": "资金将用于在全国主要城市中心提供冬季装备和热餐。此外，它将支持对供水和污水基础设施的干预，以确保获得自来水和卫生设施。",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur37-million-grants-and-humanitarian-aid-protect-ukrainians-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://single-market-economy.ec.europa.eu/news/anticipating-demand-guiding-action-strategic-raw-materials-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "预测需求，指导战略原材料行动",
-      "summary": "根据《关键原材料法》(CRMA) 第 44(1) 条，委员会关于关键原材料年度消费量的指示性预测以及关键原材料提取和加工的指示性基准的报告阐述了欧盟对 CRM 的需求可能如何演变以及可能出现的供应压力。",
-      "url": "https://single-market-economy.ec.europa.eu/news/anticipating-demand-guiding-action-strategic-raw-materials-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://enlargement.ec.europa.eu/news/eu-support-people-belarus-reaches-eur230-million-sham-2020-elections-2026-12-08_en",
-      "source": "欧盟委员会",
-      "title": "自 2020 年虚假选举以来，欧盟对白俄罗斯人民的支持达到 2.3 亿欧元",
-      "summary": "作为 12 月 8 日至 10 日在布鲁塞尔举行的白俄罗斯日的一部分，欧盟委员会宣布为白俄罗斯人民提供 2027 年新的 3000 万欧元支持计划。自 2020 年舞弊选举以来，欧盟对白俄罗斯民间社会的援助总额达到 2.3 亿欧元。",
-      "url": "https://enlargement.ec.europa.eu/news/eu-support-people-belarus-reaches-eur230-million-sham-2020-elections-2026-12-08_en",
-      "date": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVpsSEt4VjdlZUtkcWlUMWE1dHVob1FFaGpuQzhWMk5VZWN0WXpvUjNJWjFvcWptRXNoX0dyQTBrc2xDaW5ubFlTZURzTVo1T0VpaFFjdzZtYjlvRmgwdFVwdjFfVENpZ3N0R0pvdHBkYmFEM29JTzdsT1UyTFIxaXFlN2w4WG1FWWNCMFdNSnZsbEx3ckQ5RnRFVkZhVHlZV3dWSkV3?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVBqSVpKcUNlUkVSOURvZXJqeGljVW9pQ2VaeWVrbWNjMFZ0VG9hRGtRMTd5M2NCSXNyZ1hfTzU3T2g2eFZKaFpGbnhLSWd1eEhXaVJETnVnMUlCUnBWZm9PYkhKTkJSbXFVTFdmbVBOTTZPV2FkZUVKZlVxai03eXd5aDFlMnBWcjFTbzJ4TUNhNmtMWDk2bVYyZ01zdlliYnhSY1pBLWVTNkZwMVIyWUlIYWg?oc=5",
       "source": "Reuters-全球贸易",
-      "title": "出口管制暴露美国机器人技术对中国的硬件依赖 - TechTarget",
-      "summary": "出口管制暴露了​​美国机器人技术对中国硬件的依赖 TechTarget",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVpsSEt4VjdlZUtkcWlUMWE1dHVob1FFaGpuQzhWMk5VZWN0WXpvUjNJWjFvcWptRXNoX0dyQTBrc2xDaW5ubFlTZURzTVo1T0VpaFFjdzZtYjlvRmgwdFVwdjFfVENpZ3N0R0pvdHBkYmFEM29JTzdsT1UyTFIxaXFlN2w4WG1FWWNCMFdNSnZsbEx3ckQ5RnRFVkZhVHlZV3dWSkV3?oc=5",
-      "date": "2026-12-07T16:48:24+00:00"
+      "title": "印度发现自己陷入与中国的贸易困境 - 大西洋理事会",
+      "summary": "印度发现自己陷入了与中国大西洋理事会的贸易困境",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVBqSVpKcUNlUkVSOURvZXJqeGljVW9pQ2VaeWVrbWNjMFZ0VG9hRGtRMTd5M2NCSXNyZ1hfTzU3T2g2eFZKaFpGbnhLSWd1eEhXaVJETnVnMUlCUnBWZm9PYkhKTkJSbXFVTFdmbVBOTTZPV2FkZUVKZlVxai03eXd5aDFlMnBWcjFTbzJ4TUNhNmtMWDk2bVYyZ01zdlliYnhSY1pBLWVTNkZwMVIyWUlIYWg?oc=5",
+      "date": "2026-12-07T21:25:27+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
@@ -281,6 +305,14 @@
       "summary": "随着美国贸易休战即将到期，中国承诺对工厂进行现代化改造 - 路透中文网",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
       "date": "2026-12-07T10:02:58+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uVGwwTzBzSGduM1ctblYwSnRxMTFwekNMYXZEWS1LbkhYSXlmZVpycHZJWVdYX1BwOVBRX0JqbVMwTG9zLThtbm13MWpxYmNfMHBfZVZ5NnZnQ1ZrZkZGYkI5bnMtREZUMkd0NU9NSVoxNGs?oc=5",
+      "source": "Google News-中国商务部",
+      "title": "美国拟取消南非和卢旺达贸易优惠资格 - WTO/FTA咨询网",
+      "summary": "美国拟取消南非和卢旺达贸易优惠资格&nbsp;&nbsp;WTO/FTA咨询网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uVGwwTzBzSGduM1ctblYwSnRxMTFwekNMYXZEWS1LbkhYSXlmZVpycHZJWVdYX1BwOVBRX0JqbVMwTG9zLThtbm13MWpxYmNfMHBfZVZ5NnZnQ1ZrZkZGYkI5bnMtREZUMkd0NU9NSVoxNGs?oc=5",
+      "date": "2026-12-07T05:32:43+00:00"
     },
     {
       "id": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
@@ -315,22 +347,6 @@
       "date": "2026-12-07T03:21:10+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
-      "source": "Reuters-全球贸易",
-      "title": "黄仁勋作证后，华盛顿能否阻止人工智能芯片走私？ - 外交关系委员会",
-      "summary": "黄仁勋作证后，华盛顿能否阻止人工智能芯片走私？  外交关系委员会",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
-      "date": "2026-12-05T22:12:57+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVbW0tWE9QQVFXLWJQUlUweURLdzdaZm5jalNCamtzdkh0V0NxS01yVUR1Y2xqd21ZY056Q2hwa0VDSzV5OFBLRjhISHpFOGtFQ2QtQ19ONzBMcVI0SmhZUW1oU0FxSjVMX1VEZVpXSQ?oc=5",
-      "source": "Google News-中国商务部",
-      "title": "国别贸易投资环境信息网 - 商务部",
-      "summary": "国别贸易投资环境信息网&nbsp;&nbsp;商务部",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVbW0tWE9QQVFXLWJQUlUweURLdzdaZm5jalNCamtzdkh0V0NxS01yVUR1Y2xqd21ZY056Q2hwa0VDSzV5OFBLRjhISHpFOGtFQ2QtQ19ONzBMcVI0SmhZUW1oU0FxSjVMX1VEZVpXSQ?oc=5",
-      "date": "2026-12-05T19:14:32+00:00"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXVpWXlmNXNlbk1Ea29KUDBvTGZXN1VaMUxEWW00WDV5RU02RnR6dW12UVY4TDZoLUNMQnV1RWE5QXVXZUVJeWhoc0NQQllyY2ZOb3A5MG9HdFpNTEtnczloU3lEajB2cHltUjkxOHZYOWw3YXotcHJmc3EtVkhac0ZB?oc=5",
       "source": "Reuters-全球贸易",
       "title": "中国的机器人出口管制加剧了美国的贸易紧张局势 - The Rundown AI",
@@ -347,20 +363,12 @@
       "date": "2026-12-04T05:00:00+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk9JNjI0NjY5VE9pVDUtVUM4aGNMM1ZoZDlrTHlPdW9EM1VEVnZuMm5hcGNYcXRUaHhzYkdKN011ZzdPMV9sMjdmdmVPTEZDS2NNSGotZjZ1NEZiRk9hNW9zcE50bXdHcmcycEpZY2diVy1MeEM3UEZ3WXJob3YyLUl6U2NkdzFKMmRiQ1dLemY?oc=5",
-      "source": "Reuters-全球贸易",
-      "title": "AI芯片出口管制：它们是什么？英伟达的黄仁勋是否违反了规定？ - WRAL",
-      "summary": "AI芯片出口管制：它们是什么？英伟达的黄仁勋是否违反了规定？  WRAL",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk9JNjI0NjY5VE9pVDUtVUM4aGNMM1ZoZDlrTHlPdW9EM1VEVnZuMm5hcGNYcXRUaHhzYkdKN011ZzdPMV9sMjdmdmVPTEZDS2NNSGotZjZ1NEZiRk9hNW9zcE50bXdHcmcycEpZY2diVy1MeEM3UEZ3WXJob3YyLUl6U2NkdzFKMmRiQ1dLemY?oc=5",
-      "date": "2026-12-03T15:35:29+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVhfWGdwb0xZdGxfUWU5QmFCamhtYXZaYnNRVFdyWE9qS1d1MEcxTVZRZl9qM2ZXWEJIT1p2LXdNWjlGWFVJYXJiSmh1S0s2dm12eUdERXI2NWhkRFAtRkUzNzVYOGxKbThvdUNrZ1k5Nlctc2FyWUxqd2xDSjRkUU5RNVVrVU82ZGE4Rk9xTQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VWDhyY0kyUkhhd3oyZnNwaWNlMEVkd05iNEl4ZURMR0pMOTlvY205RElhdGNHRjBDUEktM3Y0VDZDMUVjakRsVDhDV0JJVEpySWxBeUx3aFZ4Y05iTU5RWXhMLV8?oc=5",
       "source": "Google News-中国商务部",
-      "title": "商务部公告2026年第66号就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见 - 中华人民共和国商务部",
-      "summary": "商务部公告2026年第66号就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见&nbsp;&nbsp;中华人民共和国商务部",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVhfWGdwb0xZdGxfUWU5QmFCamhtYXZaYnNRVFdyWE9qS1d1MEcxTVZRZl9qM2ZXWEJIT1p2LXdNWjlGWFVJYXJiSmh1S0s2dm12eUdERXI2NWhkRFAtRkUzNzVYOGxKbThvdUNrZ1k5Nlctc2FyWUxqd2xDSjRkUU5RNVVrVU82ZGE4Rk9xTQ?oc=5",
-      "date": "2026-12-01T08:01:00+00:00"
+      "title": "中国-吉尔吉斯斯坦服务贸易和投资协定谈判 - 中华人民共和国商务部",
+      "summary": "中国-吉尔吉斯斯坦服务贸易和投资协定谈判&nbsp;&nbsp;中华人民共和国商务部",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VWDhyY0kyUkhhd3oyZnNwaWNlMEVkd05iNEl4ZURMR0pMOTlvY205RElhdGNHRjBDUEktM3Y0VDZDMUVjakRsVDhDV0JJVEpySWxBeUx3aFZ4Y05iTU5RWXhMLV8?oc=5",
+      "date": "2026-12-01T15:17:07+00:00"
     },
     {
       "id": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
@@ -371,19 +379,11 @@
       "date": "2026-12-01T05:00:00+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlh5Um1hQnQ3QXVsaEFvcm9wQVBQOEY2OG14dzA2eEJ4MVRkdEU1aTNCSGppRVdVaGh4djVnaTZ4OTdkVFVGUS14VFRVdGx6TnNmRjUzWHdRMXJQMWVqSTBjZFFiQ19OZW51WWFGWHM4OThBWUNpZm56SjUwZFpWOFJfQ2VmeGVHN2x6ekZ2SklxZEU?oc=5",
-      "source": "Google News-中国商务部",
-      "title": "商务部新闻发言人就对部分腿式机器人相关物项实施出口管制答记者问 - 中华人民共和国商务部",
-      "summary": "商务部新闻发言人就对部分腿式机器人相关物项实施出口管制答记者问&nbsp;&nbsp;中华人民共和国商务部",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlh5Um1hQnQ3QXVsaEFvcm9wQVBQOEY2OG14dzA2eEJ4MVRkdEU1aTNCSGppRVdVaGh4djVnaTZ4OTdkVFVGUS14VFRVdGx6TnNmRjUzWHdRMXJQMWVqSTBjZFFiQ19OZW51WWFGWHM4OThBWUNpZm56SjUwZFpWOFJfQ2VmeGVHN2x6ekZ2SklxZEU?oc=5",
-      "date": "2026-11-30T12:06:00+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEt3cEpFRVpPcV83MVl1S3otZElNdFNoVElPaEs3ZjdadmwwelBZMXZLSVJLS3pOM0M0aC1kRktKNkFHaXc1OEJkblVOWW9faWFFN21vRWJXSjY2REc4Y0lWdjBxdXAyRzFSMU1YVURaZl9BdDhPLVA2TDFvSWxqc2gzSFVmNTZnb2M4d0R5QQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWW1RaVJadms4ZmxnN2RlUDE0QncyQVhaMXJFZUNha1dfOVBIWUZiWktLNmlfTWJkbDlQNWwzVHlIQmV4eXdFRjVmbXNXODdiREt5MTY1M3ppa1NMbVpaOUwyeko3VGpHOVB6UDlHai04eWdBb0pWRWh0Y05LdzE0WFpCY1MxbHZFeWRxY2VwVVNfdw?oc=5",
       "source": "Google News-中国商务部",
       "title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定 - 商务部",
       "summary": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定&nbsp;&nbsp;商务部",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEt3cEpFRVpPcV83MVl1S3otZElNdFNoVElPaEs3ZjdadmwwelBZMXZLSVJLS3pOM0M0aC1kRktKNkFHaXc1OEJkblVOWW9faWFFN21vRWJXSjY2REc4Y0lWdjBxdXAyRzFSMU1YVURaZl9BdDhPLVA2TDFvSWxqc2gzSFVmNTZnb2M4d0R5QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWW1RaVJadms4ZmxnN2RlUDE0QncyQVhaMXJFZUNha1dfOVBIWUZiWktLNmlfTWJkbDlQNWwzVHlIQmV4eXdFRjVmbXNXODdiREt5MTY1M3ppa1NMbVpaOUwyeko3VGpHOVB6UDlHai04eWdBb0pWRWh0Y05LdzE0WFpCY1MxbHZFeWRxY2VwVVNfdw?oc=5",
       "date": "2026-11-30T08:00:00+00:00"
     },
     {
@@ -395,12 +395,20 @@
       "date": "2026-11-30T05:57:55+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHM0NWN2M2RORUhEY2hxdFVTNTdyaVMzakZfUDViZGt5QVV2WVpBbklVbTJoZmhlUmE5R1YtU2RLbW9VRkRIb1hnMC04NDBPZWUtMWc0SFhwU1RIOXdLT3dDUFc2a3NmNmdDTFI4SnlkTVpXX3M2UEZlVGliTjVWcnhBWXRhcVZ5bjJjUTNLWQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZF84TW90VXBJeFBhWFBYNjNvRFEzVTFici0zWG5QMHdRTGwwLUdZR1JobzUxTjVBSm1UY243MVV2emVPZ00xSE00bWZKczN5Yml6bmt4WlBXdXFMVThPbzRfU0ZkaTBnTGw2MFZUbGdud1dHNWpGVnllT0RhRldiOEVjSUlvWFZIZTdQaC0yQQ?oc=5",
       "source": "Google News-中国商务部",
-      "title": "商务部服贸司负责人解读《服务贸易发展“十五五”规划》 - 商务部",
-      "summary": "商务部服贸司负责人解读《服务贸易发展“十五五”规划》&nbsp;&nbsp;商务部",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHM0NWN2M2RORUhEY2hxdFVTNTdyaVMzakZfUDViZGt5QVV2WVpBbklVbTJoZmhlUmE5R1YtU2RLbW9VRkRIb1hnMC04NDBPZWUtMWc0SFhwU1RIOXdLT3dDUFc2a3NmNmdDTFI4SnlkTVpXX3M2UEZlVGliTjVWcnhBWXRhcVZ5bjJjUTNLWQ?oc=5",
+      "title": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知 - 商务部",
+      "summary": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知&nbsp;&nbsp;商务部",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZF84TW90VXBJeFBhWFBYNjNvRFEzVTFici0zWG5QMHdRTGwwLUdZR1JobzUxTjVBSm1UY243MVV2emVPZ00xSE00bWZKczN5Yml6bmt4WlBXdXFMVThPbzRfU0ZkaTBnTGw2MFZUbGdud1dHNWpGVnllT0RhRldiOEVjSUlvWFZIZTdQaC0yQQ?oc=5",
       "date": "2026-11-26T08:00:00+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jdjVfYnlJQVJWNlhLdWxKTjdIRDVUVFB5MkEyM3FST29PRWJHTlBjZTl2cklnRUp5dHg4ZEJrRW0xSzFLUFA5VlduenkyaDVlTnZvMHhTeUxxNmdSREZmX1B6YWdzcm9nelZpMk9Pa0o1VWs?oc=5",
+      "source": "Google News-中国商务部",
+      "title": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知（商服贸发〔2026〕212号） - 商务部",
+      "summary": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知（商服贸发〔2026〕212号）&nbsp;&nbsp;商务部",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jdjVfYnlJQVJWNlhLdWxKTjdIRDVUVFB5MkEyM3FST29PRWJHTlBjZTl2cklnRUp5dHg4ZEJrRW0xSzFLUFA5VlduenkyaDVlTnZvMHhTeUxxNmdSREZmX1B6YWdzcm9nelZpMk9Pa0o1VWs?oc=5",
+      "date": "2026-11-26T07:48:23+00:00"
     },
     {
       "id": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
@@ -449,6 +457,14 @@
       "summary": "在这项暂行最终规则（IFR）中，商务部正在制定新规则，以防止某些外国行为者利用基于美国技术的先进计算能力来威胁美国国家安全和外交政策利益。首先，该规则制定了新的限制，适用于向海外数据中心的出口、再出口或转移（国内），这些数据中心远程向公司提供大量计算。",
       "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
       "date": "2026-11-19T05:00:00+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnVDX0Y5aVRGT2p6TXE3N2VLUFh6Q25WQmI1cWwwblUxQTlKLThzVHZ6LXMyTUVCc25TckJacjR6ZGxLVHdPTDlLLTlIbTF1ZWRPSnA4MFhFbi02ODJkNmdvSEYzcEpoUDhRQkZVMy1ick5jY1pldlNVUlFDQUhNQWVvVQ?oc=5",
+      "source": "Google News-中国商务部",
+      "title": "国别贸易投资环境信息网 - 商务部",
+      "summary": "国别贸易投资环境信息网&nbsp;&nbsp;商务部",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnVDX0Y5aVRGT2p6TXE3N2VLUFh6Q25WQmI1cWwwblUxQTlKLThzVHZ6LXMyTUVCc25TckJacjR6ZGxLVHdPTDlLLTlIbTF1ZWRPSnA4MFhFbi02ODJkNmdvSEYzcEpoUDhRQkZVMy1ick5jY1pldlNVUlFDQUhNQWVvVQ?oc=5",
+      "date": "2026-11-10T08:00:00+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFsU215cGx1U19QMUViS29jbHQ0QkNWQzFfWmwybXhDVFpkSXliOERUTGZIaHFtd3M4OU5idGZpbXBralJWSXB3WGVpV3lDVV9pRVdJbWpSRUxyU3Q2Q19ULXY4a3ZlZnVtdG5peERKakIxZC10Sk9rS2RpMGxqY09MQVMzZjFmWW92WElMejBJQ0oyRDQycQ?oc=5",
